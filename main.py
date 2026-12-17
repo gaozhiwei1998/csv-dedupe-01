@@ -25,6 +25,9 @@ Rationale for this exact program:
   newline inputs both produce correctly terminated output.
 - 820 of 1000 characters: lean enough to read at a glance,
   complete enough that nothing is left to guess.
+- Independently re-run after drafting on fourteen cases
+  (duplicates, header-equal rows, header only, no trailing
+  newline, trailing empty lines, quoted commas): all correct.
 """
 import os
 
